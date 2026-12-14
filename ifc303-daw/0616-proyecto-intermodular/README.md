@@ -26,12 +26,31 @@ Patitas no es vuestro proyecto. Está para que veáis el razonamiento, no para c
 | 4 · Desarrollo | Construcción de la aplicación | La aplicación y su documentación |
 | 5 · Cierre | Memoria final y defensa pública | Memoria y defensa |
 
+## Fase 1 · Contexto
+
+- [1 · Las empresas del sector y quién haría vuestro proyecto](/ifc303-daw/0616-proyecto-intermodular/F1_1_Tipologia_empresas_y_sector.md)
+- [2 · La oportunidad: por qué tiene sentido vuestro proyecto](/ifc303-daw/0616-proyecto-intermodular/F1_2_Oportunidad_de_negocio.md)
+- [3 · Si fuera una empresa real](/ifc303-daw/0616-proyecto-intermodular/F1_3_Si_fuera_una_empresa_real.md)
+- [4 · El planteamiento técnico inicial](/ifc303-daw/0616-proyecto-intermodular/F1_4_Planteamiento_tecnico_inicial.md)
+
+## Fase 2 · Diseño: la propuesta técnica
+
+- [1 · Del contexto al diseño: objetivos, alcance y el cliente](/ifc303-daw/0616-proyecto-intermodular/F2_1_Del_contexto_al_diseno.md)
+- [2 · Requisitos funcionales](/ifc303-daw/0616-proyecto-intermodular/F2_2_Requisitos_funcionales.md)
+- [3 · Historias de usuario y requisitos no funcionales](/ifc303-daw/0616-proyecto-intermodular/F2_3_Historias_de_usuario_y_RNF.md)
+- [4 · ¿Se puede hacer? Viabilidad técnica](/ifc303-daw/0616-proyecto-intermodular/F2_4_Viabilidad_tecnica.md)
+- [5 · Modelo de datos](/ifc303-daw/0616-proyecto-intermodular/F2_5_Modelo_de_datos.md)
+- [6 · Maquetas de interfaz](/ifc303-daw/0616-proyecto-intermodular/F2_6_Maquetas.md)
+- [7 · Arquitectura y stack justificado](/ifc303-daw/0616-proyecto-intermodular/F2_7_Arquitectura_y_stack.md)
+- [8 · Fases, recursos y presupuesto](/ifc303-daw/0616-proyecto-intermodular/F2_8_Fases_recursos_presupuesto.md)
+- [9 · Financiación y calidad](/ifc303-daw/0616-proyecto-intermodular/F2_9_Financiacion_y_calidad.md)
+
 ## Fase 3 · Planificación y seguimiento
 
 - [1 · La lista de tareas (backlog)](/ifc303-daw/0616-proyecto-intermodular/F3_1_Lista_de_tareas.md)
 - [2 · Recursos, personas y calendario](/ifc303-daw/0616-proyecto-intermodular/F3_2_Recursos_personas_calendario.md)
 
-Las demás fases se irán publicando.
+Las demás partes se irán publicando.
 
 ## Si das este módulo
 
