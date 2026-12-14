@@ -26,7 +26,7 @@ La **logística** es lo que tiene que estar listo antes de empezar y no depende 
 | Tarea | Qué necesita | Qué tiene que estar listo antes | Quién lo consigue y para cuándo |
 |---|---|---|---|
 | T3 · Apuntar a una persona en un turno (API) | Servidor web con PHP y MySQL en local, el repositorio, 20 voluntarios ficticios | T1 hecha (tablas) y los datos de prueba preparados | Los datos de prueba, la persona responsable de T1, antes de la primera sesión del tramo |
-| T6 · Probarlo en el móvil de la coordinadora | Un móvil como el que usa la coordinadora y la aplicación desplegada en un servidor de pruebas | Pedir a la coordinadora que nos deje probar en su móvil · servidor de pruebas montado | Una persona del equipo se lo pide una semana antes de la prueba |
+| T6 · Probar el recorrido con voluntarios inventados | Un móvil como el que usa la coordinadora y la aplicación desplegada en un servidor de pruebas | Saber qué móvil usa la coordinadora · servidor de pruebas montado | Una persona del equipo lo pregunta una semana antes de la prueba |
 
 Fijaos en que preparar los datos de prueba aparece como algo que hay que hacer. No es un detalle: es una tarea más, con responsable y horas.
 
@@ -67,7 +67,7 @@ La suma de las horas estimadas de las tareas del tramo tiene que caber ahí.
 
 ### Ejemplo resuelto: el primer tramo de Patitas
 
-Equipo de tres personas, tramo de cuatro clases de una hora con unos 40 minutos útiles cada una.
+Equipo de tres personas, tramo de cuatro clases de una hora con unos 40 minutos útiles cada una. En el apartado 1 dejaron en el primer tramo las tareas T1 a T7 y T9.
 
 | Concepto | Cuenta | Horas (equipo) |
 |---|---|---|
@@ -76,9 +76,10 @@ Equipo de tres personas, tramo de cuatro clases de una hora con unos 40 minutos 
 | = Capacidad | | = 14 h |
 | − Holgura del 25 % | ausencias, imprevistos, lo que falla a la primera | − 3,5 h |
 | = Horas planificables | | = 10,5 h |
-| Tareas T1 a T6 | 1 + 1,5 + 2 + 3 + 1 + 1,5 | 10 h → **cabe** |
+| Tareas T1-T7 y T9 | 1 + 1,5 + 2 + 3 + 1 + 1,5 + 2 + 0,5 | 12,5 h → **no cabe** |
+| Qué sale y a dónde va | T7 (inicio de sesión, 2 h) pasa al segundo tramo; mientras, se prueba con un usuario fijo de pruebas | 10,5 h → **cabe, justo** |
 
-Si la suma hubiera dado 13 h, no cabe: se saca algo del tramo (por ejemplo, lo que sea Should y no Must) y se dice a dónde va. Y si las horas no coinciden con las de la propuesta técnica, no pasa nada, pero hay que explicar por qué: ahora sabéis más que entonces.
+Fijaos en lo que *no* hicieron: subir las horas fuera de clase o quitar la holgura para que cuadrara. Sacaron una tarea y dijeron a dónde iba. Y si las horas no coinciden con las de la propuesta técnica, no pasa nada, pero hay que explicar por qué: ahora sabéis más que entonces.
 
 Las horas fuera de clase son las de verdad, no las que quedarían bien. Lo que ponga el plan se verá después en el repositorio y en la bitácora.
 
@@ -97,36 +98,87 @@ Igual que en la lista de tareas, el apartado termina con lo que habéis supuesto
 
 > ⚠️ Todo el desarrollo y las pruebas se hacen con datos ficticios. Preparar esos datos es una tarea más: tiene responsable y horas.
 
-## Ficha de trabajo
+## La ficha, resuelta con Patitas
 
-La ficha tiene cuatro bloques: 2.1 Recursos y logística por tarea · 2.2 Personas y tiempos · 2.3 Calendario real y capacidad · 2.4 Lo que no sabemos. Se rellena en equipo y no se entrega: el reparto, las horas y el calendario son decisiones del equipo y pueden coincidir; la explicación de por qué se ha decidido así la escribe cada persona en su propio plan.
+Así queda el apartado completo para el primer tramo de Patitas, con las tareas del apartado 1.
 
-- Descarga: [Ficha · Apartado 2 · Recursos, personas y calendario (.docx)](ifc303-daw/0616-proyecto-intermodular/descargas/F3_2_Ficha_recursos_personas_calendario.docx ':ignore')
+### 2.1 Recursos y logística por tarea
 
-<details>
-<summary><strong>Para docentes: cómo se trabaja este apartado en clase</strong></summary>
+| Tarea | Qué necesita | Qué tiene que estar listo antes | Quién lo consigue | Para cuándo |
+|---|---|---|---|---|
+| T1 | MySQL en local, el repositorio, un script con voluntarios y turnos ficticios | — | — | — |
+| T3 | PHP y MySQL en local, el repositorio | T1 hecha y los datos de prueba cargados | Persona A (responsable de T1) | Primera clase del tramo |
+| T4 | La maqueta de la pantalla, un móvil o el navegador en modo móvil | La API de T2 y T3 funcionando | Personas B y C | Final de la primera semana |
+| T6 | Un móvil como el de la coordinadora, la aplicación en un servidor de pruebas | Saber qué móvil usa · servidor de pruebas montado | Persona C | Una semana antes de la prueba |
+| T9 | Acceso a un servidor que pueda enviar correo, una cuenta de correo del equipo | Pedir los datos de acceso al servidor | Persona A | Antes de empezar el tramo |
 
-**Qué necesita el grupo antes de empezar.** La lista de tareas del apartado 1 y los perfiles y horas de la propuesta técnica. Si algún equipo llega sin lista, que trabaje solo con las tareas del primer tramo, aunque sean pocas.
+### 2.2 Personas y tiempos
 
-**Una sesión de 55 minutos.**
+| Tarea | Responsable | Revisa | Horas | Tramo | De dónde sale la cifra |
+|---|---|---|---|---|---|
+| T1 | A | B | 1 | 1 | Tablas parecidas en la práctica de bases de datos de primero |
+| T2 | B | C | 1,5 | 1 | Una consulta y una ruta de API; suposición |
+| T3 | C | A | 2 | 1 | Como T2, más comprobar las plazas |
+| T4 | B | C | 3 | 1 | Una pantalla de listado nos llevó 2 h en otro módulo; +1 por el botón y los mensajes |
+| T5 | C | B | 1 | 1 | Suposición: es una comprobación y un mensaje |
+| T6 | C | A | 1,5 | 1 | Recorrer los criterios de aceptación con los datos de prueba |
+| T7 | A | B | 2 | 2 | Seguimos un tutorial de inicio de sesión y nos llevó algo menos de 2 h |
+| T9 | A | C | 0,5 | 1 | Prueba de media hora: si no sale, es un problema y lo sabremos pronto |
 
-| Minutos | Qué |
-|---|---|
-| 0-5 | Dónde estamos: de la lista de tareas al plan |
-| 5-17 | Teoría con el mismo ejemplo de otra aplicación que en el apartado 1: recursos, personas, calendario y la cuenta de capacidad |
-| 17-42 | Trabajo en equipo: 2.1 recursos y logística (8 min), 2.2 personas y tiempos (9 min), 2.3 calendario y capacidad (8 min). Primero el primer tramo |
-| 42-49 | Puesta en común: ¿cabe o no cabe? |
-| 49-55 | Cierre individual |
+Lo más incierto (T9) y lo más grande (T4) no los lleva la misma persona.
 
-**Preguntas para la puesta en común.** ¿Qué necesitáis que no depende de vosotros, quién lo consigue y cuándo? ¿Qué tarea tiene la estimación más insegura y por qué? ¿Qué pasa si una persona falta una semana del tramo? ¿Qué habéis sacado para que quepa? ¿Por qué estas horas no coinciden con las de la propuesta técnica?
+### 2.3 Calendario real y capacidad
 
-**Preguntas de cierre** (para la bitácora individual): la decisión más importante sobre el reparto o los tiempos y por qué; si usaron IA, qué hizo ella y qué hicieron ellos; cómo contarían a otra persona lo que han decidido.
+| Tramo | Clases | Minutos útiles por persona | Horas fuera de clase por persona | Tareas previstas |
+|---|---|---|---|---|
+| Primer tramo | Planificación · trabajo · revisión con el cliente · trabajo | 4 × 40 min | 2 h (1 por semana) | T1-T6, T9 |
+| Segundo tramo | Planificación · trabajo · trabajo · revisión con el cliente | 4 × 40 min | 2 h | T7, T8, T10 |
 
-**Qué suele pasar en clase.** El grupo no sabe cómo estimar horas de forma realista, porque nunca lo ha hecho. Conviene llevar preparada la parte de «Cómo estimar si nunca lo habéis hecho» y, sobre todo, insistir en que la estimación se va a comparar con lo real durante la ejecución: no se pide acertar, se pide una cifra razonada que se pueda corregir.
+La cuenta del primer tramo es la del ejemplo de arriba.
 
-**Decisiones de diseño.**
-- El calendario se hace sobre las clases reales del curso, con sus días de planificación y de revisión con el cliente ya colocados. Así la cuenta de capacidad no es un ejercicio abstracto.
-- Se trabaja con detalle solo el primer tramo; el segundo se deja para casa o para el inicio de la ejecución. Con el tiempo de una sesión no da para todo, y planificar el segundo tramo con detalle antes de haber hecho el primero tiene poco sentido.
-- Se pide escribir las operaciones de la cuenta, no solo el resultado: es lo que permite ver si la holgura y las horas fuera de clase son realistas.
+### 2.4 Lo que no sabemos
 
-</details>
+| Qué no sabemos o suponemos | Tareas | De quién depende | ¿Hay que pedirlo antes de empezar? |
+|---|---|---|---|
+| Si nos darán acceso a un servidor que envíe correo a tiempo | T9 | De quien lleva el servidor | Sí |
+| T4 es la estimación menos fiable: entre 2 y 5 horas | T4 | De nosotros | No: se mide en la primera semana |
+| Si la coordinadora puede venir a la revisión del tramo | — | De la coordinadora | Sí |
+
+## Plantilla para vuestro plan
+
+Copiad estas tablas en vuestro propio documento y rellenadlas con vuestro proyecto. Escribid las operaciones de la cuenta, no solo el resultado.
+
+**2.1 Recursos y logística por tarea**
+
+| Tarea | Qué necesita | Qué tiene que estar listo antes | Quién lo consigue | Para cuándo |
+|---|---|---|---|---|
+| | | | | |
+
+**2.2 Personas y tiempos**
+
+| Tarea | Responsable | Revisa | Horas | Tramo | De dónde sale la cifra |
+|---|---|---|---|---|---|
+| | | | | | |
+
+**2.3 Calendario real y capacidad**
+
+| Tramo | Clases | Minutos útiles por persona | Horas fuera de clase por persona | Tareas previstas |
+|---|---|---|---|---|
+| Primer tramo | | | | |
+| Segundo tramo | | | | |
+
+| Concepto | Cuenta | Horas (equipo) |
+|---|---|---|
+| Horas útiles de clase | | |
+| + Horas fuera de clase | | |
+| = Capacidad | | |
+| − Holgura (% y por qué) | | |
+| = Horas planificables | | |
+| Suma de horas de las tareas del tramo | | |
+| ¿Cabe? Si no, qué sale y a dónde va | | |
+
+**2.4 Lo que no sabemos**
+
+| Qué no sabemos o suponemos | Tareas | De quién depende | ¿Hay que pedirlo antes de empezar? |
+|---|---|---|---|
+| | | | |

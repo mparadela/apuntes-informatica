@@ -96,36 +96,82 @@ La lista termina con dos decisiones más:
 
 > ⚠️ Todo el desarrollo y las pruebas se hacen con datos ficticios. En ningún momento se usan datos personales reales.
 
-## Ficha de trabajo
+## La ficha, resuelta con Patitas
 
-La ficha tiene cuatro bloques: 1.1 Lista de tareas · 1.2 Orden y por qué · 1.3 Hasta dónde llegáis en el primer tramo · 1.4 Lo que no sabemos. Se rellena en equipo y no se entrega: cada persona pasa lo decidido a su propio plan de ejecución, con sus palabras.
+Así queda el apartado completo para Patitas, con todas las historias Must y una Should, no solo la del ejemplo. Leedlo como un modelo de razonamiento: vuestro proyecto tendrá otras tareas y otro orden.
 
-- Descarga: [Ficha · Apartado 1 · Lista de tareas (.docx)](ifc303-daw/0616-proyecto-intermodular/descargas/F3_1_Ficha_lista_de_tareas.docx ':ignore')
+### 1.1 Lista de tareas
 
-<details>
-<summary><strong>Para docentes: cómo se trabaja este apartado en clase</strong></summary>
+| Nº | Tarea (verbo + resultado) | De qué sale | Hecha cuando… | Tamaño | Va después de |
+|---|---|---|---|---|---|
+| T1 | Crear las tablas de turnos e inscripciones | Modelo de datos | se cargan 20 voluntarios y dos semanas de turnos ficticios, y la base rechaza a la misma persona dos veces en un turno | Media | — |
+| T2 | Listar los turnos con plazas libres (API) | Historia «apuntarse» · pieza API | con los datos de prueba devuelve solo los turnos con plazas | Pequeña | T1 |
+| T3 | Apuntar a una persona en un turno (API) | Historia «apuntarse» · pieza API | la inscripción se guarda y el turno tiene una plaza menos | Media | T1 |
+| T4 | Pantalla de turnos libres con botón «Apuntarme» | Historia «apuntarse» · maqueta | otra persona del equipo se apunta desde el móvil sin ayuda | Grande | T2, T3 |
+| T5 | Impedir apuntarse a un turno completo | Criterio «algo va mal» | con el turno lleno sale un aviso y no se guarda nada | Pequeña | T4 |
+| T6 | Probar el recorrido con voluntarios inventados | Criterios de aceptación · protección de datos | los criterios de la historia se cumplen con datos ficticios | Pequeña | T5 |
+| T7 | Iniciar sesión con usuario y contraseña | Requisito no funcional de seguridad | con una contraseña errónea no entra; con la buena llega a sus turnos | Media | T1 |
+| T8 | Cuadrante de la coordinadora: quién va a cada turno | Historia «ver el cuadrante» · maqueta | la coordinadora ve el día completo con nombres sin tocar la base | Grande | T3, T7 |
+| T9 | Prueba mínima: enviar un correo desde el servidor | Riesgo del aviso por correo | llega un correo de prueba a una cuenta del equipo | Pequeña | — |
+| T10 | Borrarse de un turno (API y botón) | Historia «borrarse» | la plaza vuelve a quedar libre | Media | T3 |
+| T11 | Avisar a la coordinadora de una baja con menos de 24 h | Historia «aviso» (Should) | al borrarse alguien, le llega un correo con el turno y el nombre | Media | T9, T10 |
 
-**Qué necesita el grupo antes de empezar.** La propuesta técnica cerrada: alcance con Must, historias con criterios de aceptación y piezas de la arquitectura. Si llegan sin eso, la lista de tareas sale inventada.
+### 1.2 Orden y por qué
 
-**Una sesión de 55 minutos.**
+| Orden | Tareas | Por qué van aquí | Motivo |
+|---|---|---|---|
+| 1 | T1 · T9 | Todo depende de las tablas. El correo es lo que menos sabemos si funciona: si falla, queda tiempo para buscar otra vía | Dependencia · riesgo |
+| 2 | T2 · T3 · T7 | Tres personas a la vez, cada una sobre lo que ya hay. El acceso protege datos personales | Dependencia · valor |
+| 3 | T4 | Con ella una voluntaria ya puede apuntarse: es lo primero que el cliente puede usar | Valor |
+| 4 | T5 · T6 | Cierran la historia principal con su caso de error y su prueba | Valor |
+| 5 | T8 · T10 | Los otros Must: sin cuadrante, la coordinadora sigue con el papel | Valor |
+| 6 | T11 | Es Should, y solo tiene sentido si T9 salió bien | Valor · dependencia |
 
-| Minutos | Qué |
-|---|---|
-| 0-8 | Dónde estamos: de la propuesta técnica al plan de ejecución |
-| 8-18 | Teoría con un ejemplo de *otra* aplicación (historia → tareas, tarea buena, dependencias, valor y riesgo) |
-| 18-40 | Trabajo en equipo: 1.1 lista (10 min), 1.2 orden (7 min), 1.3 primer corte (5 min) |
-| 40-48 | Puesta en común con preguntas «¿y si…?» |
-| 48-55 | Cierre individual |
+### 1.3 Hasta dónde llegáis en el primer tramo
 
-**Preguntas para la puesta en común.** ¿Qué se bloquea si esta tarea se retrasa una semana? ¿Por qué esta primera y no esta otra? ¿Cuál es la más arriesgada y por qué no está al final? ¿Qué dos tareas pueden hacer dos personas a la vez? ¿Qué dejaríais fuera del primer tramo si falta tiempo? Lo que no sepan responder va al bloque 1.4.
+| Tramo | Tareas | Qué se puede enseñar al cliente al terminar |
+|---|---|---|
+| Primer tramo | T1-T7, T9 | Una voluntaria entra, ve los turnos libres y se apunta; si el turno está lleno, no la deja |
+| Segundo tramo | T8, T10 | La coordinadora ve el cuadrante y las voluntarias pueden borrarse |
+| Fuera, o solo si sobra tiempo | T11 | Aviso por correo de las bajas de última hora |
 
-**Preguntas de cierre** (para la bitácora individual): la decisión más importante sobre el orden y por qué; si usaron IA, qué hizo ella y qué hicieron ellos; cómo contarían a otra persona lo que han hecho hoy.
+Es provisional: en el apartado 2, al hacer la cuenta de horas, se verá si cabe.
 
-**Decisiones de diseño.**
-- El ejemplo de la teoría es siempre de otra aplicación, para que no copien la solución de su propio proyecto.
-- En esta sesión no se ponen horas ni personas. Separarlo obliga a pensar primero *qué* hay que hacer y después *quién y cuánto*, y evita que el reparto condicione la lista.
-- La ficha se piensa en equipo y cada persona redacta su propio plan. Así el reparto coincide dentro del equipo, pero cada uno tiene que poder explicarlo.
+### 1.4 Lo que no sabemos
 
-**Qué suele pasar en clase.** Al tener que listar *todas* las tareas, el grupo se bloquea: se queda en la inmediata y sin concretar («crear la base de datos») y no ve más allá. Lo que funcionó fue volver a explicar que las tareas salen de los requisitos funcionales, los no funcionales y las historias de usuario, y llevarlo a un caso extremo: «Si hoy creas la base de datos, ¿puedes entregar el proyecto?». La respuesta obvia (no) obliga a preguntarse qué falta, y de ahí sale el resto de la lista.
+| Qué no sabemos o suponemos | Tareas a las que afecta | De quién depende | ¿Pregunta para el cliente? |
+|---|---|---|---|
+| Si el servidor de la protectora deja enviar correo | T9, T11 | De quien lleva el servidor | Sí |
+| Cuántas plazas tiene cada turno y si es siempre igual | T1, T5 | De la coordinadora | Sí |
+| Si la coordinadora mira el cuadrante en el móvil o en el ordenador | T8 | De la coordinadora | Sí |
 
-</details>
+## Plantilla para vuestro plan
+
+Copiad estas tablas en vuestro propio documento y rellenadlas con vuestro proyecto. Añadid tantas filas como haga falta.
+
+**1.1 Lista de tareas**
+
+| Nº | Tarea (verbo + resultado) | De qué sale | Hecha cuando… | Tamaño | Va después de |
+|---|---|---|---|---|---|
+| T1 | | | | | |
+| T2 | | | | | |
+
+**1.2 Orden y por qué**
+
+| Orden | Tareas | Por qué van aquí | Motivo: dependencia, valor o riesgo |
+|---|---|---|---|
+| 1 | | | |
+
+**1.3 Hasta dónde llegáis en el primer tramo**
+
+| Tramo | Tareas | Qué se puede enseñar al cliente al terminar |
+|---|---|---|
+| Primer tramo | | |
+| Segundo tramo | | |
+| Fuera, o solo si sobra tiempo | | |
+
+**1.4 Lo que no sabemos**
+
+| Qué no sabemos o suponemos | Tareas a las que afecta | De quién depende | ¿Pregunta para el cliente? |
+|---|---|---|---|
+| | | | |
