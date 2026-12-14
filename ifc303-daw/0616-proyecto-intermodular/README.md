@@ -6,7 +6,7 @@ En este módulo no hay temas que estudiar para un examen. Hay un proyecto de ver
 
 ¿Por qué no fichas sueltas, una por tema? Porque en un proyecto real nadie rellena documentos que no vuelve a usar. Aquí todo lo que se hace en clase va a parar a un único documento que crece apartado a apartado: lo que se investiga en la primera fase sirve para diseñar en la segunda, y lo que se diseña sirve para planificar en la tercera. Cada clase empieza diciendo qué tenéis ya y qué añadís hoy, y nada se pregunta dos veces.
 
-Cada clase sigue el mismo ritmo: un poco de teoría con un ejemplo de *otra* aplicación, trabajo en equipo sobre vuestro proyecto con una ficha de apoyo, una puesta en común donde se ponen a prueba las decisiones y un cierre individual para la bitácora. La ficha se piensa en equipo, pero cada persona redacta su propio documento con sus palabras: tenéis que poder explicar cada decisión, no solo haberla visto tomar.
+Cada clase sigue el mismo ritmo: un poco de teoría con un ejemplo de *otra* aplicación, trabajo en equipo sobre vuestro proyecto con una ficha de apoyo (en cada página la tenéis resuelta con el ejemplo y en blanco para copiar), una puesta en común donde se ponen a prueba las decisiones y un cierre individual para la bitácora. La ficha se piensa en equipo, pero cada persona redacta su propio documento con sus palabras: tenéis que poder explicar cada decisión, no solo haberla visto tomar.
 
 Al final, el proyecto se defiende en público. Lo que pesa es si sabéis explicar por qué vuestra aplicación es como es.
 
@@ -35,9 +35,4 @@ Las demás fases se irán publicando.
 
 ## Si das este módulo
 
-Esta guía también está pensada para docentes que impartan el Proyecto Intermodular. Al final de cada página hay un desplegable **«Para docentes»** con cómo se trabaja ese apartado en una sesión, las preguntas para la puesta en común, las decisiones de diseño y lo que suele pasar en clase. La evaluación no se publica en esta web, como en el resto de módulos.
-
-# Descargas
-
-- [Fase 3 · Ficha · 1. Lista de tareas (DOCX)](ifc303-daw/0616-proyecto-intermodular/descargas/F3_1_Ficha_lista_de_tareas.docx ':ignore')
-- [Fase 3 · Ficha · 2. Recursos, personas y calendario (DOCX)](ifc303-daw/0616-proyecto-intermodular/descargas/F3_2_Ficha_recursos_personas_calendario.docx ':ignore')
+Estas páginas están pensadas también como base para docentes que impartan el Proyecto Intermodular: la teoría de cada apartado, un ejemplo resuelto y una plantilla, para que cada cual prepare sus propias clases a su manera. La evaluación no se publica en esta web, como en el resto de módulos.
